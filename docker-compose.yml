@@ -1,0 +1,59 @@
+# CloudDrive AI — local orchestration
+#
+# Usage:
+#   docker compose up -d postgres        # start only PostgreSQL
+#   docker compose up -d                 # start PostgreSQL + backend + frontend
+#
+# Round 1 note: the backend defaults to SQLite so it runs with zero dependencies.
+# PostgreSQL is provided here as the production-grade datastore the schema targets.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: clouddrive-postgres
+    environment:
+      POSTGRES_USER: clouddrive
+      POSTGRES_PASSWORD: clouddrive
+      POSTGRES_DB: clouddrive
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U clouddrive"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: clouddrive-backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://clouddrive:clouddrive@postgres:5432/clouddrive
+      CORS_ORIGINS: http://localhost:5173
+      STORAGE_DIR: /data/storage
+    ports:
+      - "8000:8000"
+    volumes:
+      - backend_storage:/data/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  frontend:
+    build:
+      context: frontend
+      dockerfile: Dockerfile
+    container_name: clouddrive-frontend
+    environment:
+      VITE_API_BASE: http://localhost:8000
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:
+  backend_storage:

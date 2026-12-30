@@ -1,0 +1,95 @@
+{
+  "dataset_version": "1.0",
+  "dataset_size": 155,
+  "corpus_size": 18,
+  "embedding_model": "BAAI/bge-small-zh-v1.5",
+  "reranker_model": "BAAI/bge-reranker-base",
+  "executed_at": "2026-12-25T08:36:39.706061+00:00",
+  "strategies": {
+    "bm25": {
+      "recall@5": 0.8323,
+      "recall@10": 0.8355,
+      "precision@10": 0.1058,
+      "mrr": 0.8204,
+      "ndcg@5": 0.8062,
+      "ndcg@10": 0.808,
+      "zero_result_rate": 0.0968,
+      "avg_latency_ms": 46.6,
+      "p95_latency_ms": 84.1,
+      "failed_queries": [
+        "虚拟环境",
+        "甜点",
+        "烘焙",
+        "蜀地",
+        "资金规划",
+        "资金",
+        "编程规范",
+        "租赁",
+        "锻炼",
+        "理财"
+      ]
+    },
+    "vector": {
+      "recall@5": 0.8562,
+      "recall@10": 0.9129,
+      "precision@10": 0.1168,
+      "mrr": 0.7933,
+      "ndcg@5": 0.7866,
+      "ndcg@10": 0.8064,
+      "zero_result_rate": 0.0,
+      "avg_latency_ms": 47.2,
+      "p95_latency_ms": 92.5,
+      "failed_queries": [
+        "pgvector",
+        "HNSW",
+        "CTR",
+        "多样性",
+        "单元测试"
+      ]
+    },
+    "hybrid": {
+      "recall@5": 0.8887,
+      "recall@10": 0.9129,
+      "precision@10": 0.1168,
+      "mrr": 0.8771,
+      "ndcg@5": 0.8609,
+      "ndcg@10": 0.8694,
+      "zero_result_rate": 0.0,
+      "avg_latency_ms": 44.5,
+      "p95_latency_ms": 82.7,
+      "failed_queries": [
+        "虚拟环境"
+      ]
+    },
+    "rrf": {
+      "recall@5": 0.8976,
+      "recall@10": 0.9129,
+      "precision@10": 0.1168,
+      "mrr": 0.8706,
+      "ndcg@5": 0.8619,
+      "ndcg@10": 0.8671,
+      "zero_result_rate": 0.0,
+      "avg_latency_ms": 49.9,
+      "p95_latency_ms": 108.4,
+      "failed_queries": [
+        "虚拟环境"
+      ]
+    },
+    "reranker": {
+      "recall@5": 0.8849,
+      "recall@10": 0.9108,
+      "precision@10": 0.1161,
+      "mrr": 0.8457,
+      "ndcg@5": 0.838,
+      "ndcg@10": 0.8472,
+      "zero_result_rate": 0.0,
+      "avg_latency_ms": 3948.3,
+      "p95_latency_ms": 7057.2,
+      "failed_queries": [
+        "用户反馈统计",
+        "虚拟环境",
+        "汇报"
+      ]
+    }
+  }
+}

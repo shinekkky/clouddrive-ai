@@ -1,0 +1,69 @@
+/* CloudDrive AI — design tokens (single source of truth).
+   Mirrored in docs/design/mobile_page_spec.md. */
+
+:root {
+  /* Color */
+  --color-primary: #2563eb;
+  --color-primary-weak: #eef4ff;
+  --color-bg: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-surface-2: #f1f3f6;
+  --color-text: #171b22;
+  --color-text-secondary: #5c6470;
+  --color-text-tertiary: #9aa2ae;
+  --color-border: #e5e8ee;
+  --color-danger: #dc2626;
+  --color-danger-weak: #fdecec;
+  --color-success: #16a34a;
+  --color-success-weak: #e8f7ee;
+  --color-warning: #d97706;
+  --color-warning-weak: #fdf3e3;
+  --color-info: #0e7490;
+  --color-info-weak: #e6f4f7;
+  --color-muted: #9aa2ae;
+
+  /* File-type accent colors */
+  --file-document: #2563eb;
+  --file-spreadsheet: #16a34a;
+  --file-presentation: #ea580c;
+  --file-image: #9333ea;
+  --file-pdf: #dc2626;
+  --file-video: #db2777;
+  --file-audio: #0891b2;
+  --file-archive: #6b7280;
+  --file-other: #9aa2ae;
+
+  /* Spacing (4px base) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Typography */
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-size-xs: 12px;
+  --font-size-sm: 13px;
+  --font-size-md: 15px;
+  --font-size-lg: 17px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 2px 8px rgba(16, 24, 40, 0.08);
+
+  /* Layout */
+  --bottom-nav-height: 56px;
+  --header-height: 52px;
+  --content-max-width: 720px;
+}

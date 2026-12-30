@@ -1,0 +1,101 @@
+"""Pydantic schemas — the API contract surface shared with the frontend."""
+
+from backend.schemas.analytics import (
+    FeedbackAnalysisResponse,
+    FileTypePerformanceResponse,
+    FunnelResponse,
+    OverviewResponse,
+    QueryTypeResponse,
+    RecommendationFunnelResponse,
+    SearchFunnelResponse,
+    SearchTermsResponse,
+    StrategyComparisonResponse,
+    ZeroResultResponse,
+)
+from backend.schemas.assistant import (
+    AssistantMessageOut,
+    AssistantQueryRequest,
+    AssistantQueryResponse,
+    Citation,
+    ConversationListResponse,
+)
+from backend.schemas.common import FeatureStatusOut, HealthOut, Paginated
+from backend.schemas.event import EventBatchIn, EventBatchOut, EventIn, EventOut
+from backend.schemas.file import (
+    FileFilters,
+    FileListResponse,
+    FileOut,
+    FileUpdate,
+    FolderOut,
+    StorageOverview,
+    UploadResult,
+)
+from backend.schemas.organization import (
+    OrganizationConfirmRequest,
+    OrganizationConfirmResponse,
+    OrganizationHistoryItem,
+    OrganizationSuggestion,
+    OrganizationSuggestionsResponse,
+    OrganizationUndoRequest,
+    OrganizationUndoResponse,
+)
+from backend.schemas.recommendation import (
+    RecommendationFeedbackRequest,
+    RecommendationItem,
+    RecommendationResponse,
+)
+from backend.schemas.search import (
+    SearchFeedbackRequest,
+    SearchFilters,
+    SearchHistoryItem,
+    SearchHistoryResponse,
+    SearchHit,
+    SearchRequest,
+    SearchResponse,
+)
+
+__all__ = [
+    "FeatureStatusOut",
+    "HealthOut",
+    "Paginated",
+    "FileOut",
+    "FileUpdate",
+    "FileFilters",
+    "FileListResponse",
+    "FolderOut",
+    "StorageOverview",
+    "UploadResult",
+    "SearchRequest",
+    "SearchFilters",
+    "SearchHit",
+    "SearchResponse",
+    "SearchFeedbackRequest",
+    "SearchHistoryItem",
+    "SearchHistoryResponse",
+    "OrganizationSuggestion",
+    "OrganizationSuggestionsResponse",
+    "OrganizationConfirmRequest",
+    "OrganizationConfirmResponse",
+    "OrganizationUndoRequest",
+    "OrganizationUndoResponse",
+    "OrganizationHistoryItem",
+    "RecommendationItem",
+    "RecommendationResponse",
+    "RecommendationFeedbackRequest",
+    "AssistantQueryRequest",
+    "AssistantQueryResponse",
+    "AssistantMessageOut",
+    "Citation",
+    "ConversationListResponse",
+    "EventIn",
+    "EventOut",
+    "EventBatchIn",
+    "EventBatchOut",
+    "OverviewResponse",
+    "FunnelResponse",
+    "SearchFunnelResponse",
+    "RecommendationFunnelResponse",
+    "SearchTermsResponse",
+    "ZeroResultResponse",
+    "StrategyComparisonResponse",
+]
